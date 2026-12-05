@@ -24,7 +24,7 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '7.6'
+          gradle-version: '8.4'
 
       - name: Verify Android SDK
         run: |
