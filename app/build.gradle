@@ -5,15 +5,14 @@ id 'org.jetbrains.kotlin.android' version '1.9.22' apply false
 
 android {
     namespace 'com.crypax.cbtbot'
-    compileSdk 33
+    compileSdk 34
 
     defaultConfig {
-        applicationId "com.crypax.cbtbot"
-        minSdk 26
-        targetSdk 33
-        versionCode 1
-        versionName "1.0"
+        ...
+        targetSdk 34
     }
+}
+
 
     buildTypes {
         release {
